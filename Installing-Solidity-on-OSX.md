@@ -17,8 +17,8 @@ To install the most recent `0.4.x` / `0.5.x` version of Solidity you can also us
 
 To install an older version, you can use a Homebrew formula directly from Github:
 
-1. Find the commit in [`ethereum/homebrew-ethereum`](https://github.com/ethereum/homebrew-ethereum/commits/master/solidity.rb) which references the version you wish to install
-2. Navigate the repository until you have the raw file link for `solidity.rb` at that commit.
+1. Find the commit in [`ethereum/homebrew-ethereum`](https://github.com/ethereum/homebrew-ethereum/commits/master/solidity.rb) which references the version you wish to install.
+2. Navigate the repository until you have the raw file link for `solidity.rb` at that commit. Make sure the link begins with `https://raw.githubusercontent.com/` - get it from the "Raw" button in the upper right, immediately above the source code.
 3. Install it using brew:
 
 ```bash
